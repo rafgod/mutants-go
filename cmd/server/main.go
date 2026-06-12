@@ -5,7 +5,7 @@ import (
 	"net/http"
 	"os"
 
-	"github.com/rafgod/mutants/internal/app"
+	"github.com/rafgod/mutants-go/internal/app"
 )
 
 func main() {
@@ -15,7 +15,7 @@ func main() {
 	}
 
 	application := app.NewApplication()
-	log.Printf("mutants API listening on %s", addr)
+	log.Printf("mutants-go API listening on %s", addr)
 	if err := http.ListenAndServe(addr, application.Handler); err != nil {
 		log.Fatal(err)
 	}

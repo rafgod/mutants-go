@@ -5,9 +5,9 @@ import (
 	"log"
 	"net/http"
 
-	"github.com/rafgod/mutants/internal/dto"
-	"github.com/rafgod/mutants/internal/service"
-	"github.com/rafgod/mutants/internal/validator"
+	"github.com/rafgod/mutants-go/internal/dto"
+	"github.com/rafgod/mutants-go/internal/service"
+	"github.com/rafgod/mutants-go/internal/validator"
 )
 
 type MutantsHandler struct {

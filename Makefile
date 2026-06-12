@@ -24,7 +24,7 @@ run:
 	go run ./cmd/server
 
 build:
-	go build -o bin/mutants ./cmd/server
+	go build -o bin/mutants-go ./cmd/server
 
 clean:
 	rm -rf bin coverage.out

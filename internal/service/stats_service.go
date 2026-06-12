@@ -1,8 +1,8 @@
 package service
 
 import (
-	"github.com/rafgod/mutants/internal/dto"
-	"github.com/rafgod/mutants/internal/repository"
+	"github.com/rafgod/mutants-go/internal/dto"
+	"github.com/rafgod/mutants-go/internal/repository"
 )
 
 type StatsService struct {

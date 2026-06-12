@@ -5,8 +5,8 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/rafgod/mutants/internal/dto"
-	"github.com/rafgod/mutants/internal/validator"
+	"github.com/rafgod/mutants-go/internal/dto"
+	"github.com/rafgod/mutants-go/internal/validator"
 )
 
 func TestValidateMutantRequest(t *testing.T) {

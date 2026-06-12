@@ -1,4 +1,4 @@
-module github.com/rafgod/mutants
+module github.com/rafgod/mutants-go
 
 go 1.22
 

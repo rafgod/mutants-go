@@ -6,9 +6,9 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/rafgod/mutants/internal/helper"
-	"github.com/rafgod/mutants/internal/repository"
-	"github.com/rafgod/mutants/internal/service"
+	"github.com/rafgod/mutants-go/internal/helper"
+	"github.com/rafgod/mutants-go/internal/repository"
+	"github.com/rafgod/mutants-go/internal/service"
 )
 
 func TestMutantsService_IsMutant(t *testing.T) {

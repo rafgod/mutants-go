@@ -3,7 +3,7 @@ package repository
 import (
 	"sync"
 
-	"github.com/rafgod/mutants/internal/model"
+	"github.com/rafgod/mutants-go/internal/model"
 )
 
 type MemoryDNARepository struct {

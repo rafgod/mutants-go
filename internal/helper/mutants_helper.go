@@ -3,8 +3,8 @@ package helper
 import (
 	"strings"
 
-	"github.com/rafgod/mutants/internal/model"
-	"github.com/rafgod/mutants/internal/repository"
+	"github.com/rafgod/mutants-go/internal/model"
+	"github.com/rafgod/mutants-go/internal/repository"
 )
 
 const sequencesDNALength = 4

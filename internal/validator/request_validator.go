@@ -4,7 +4,7 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/rafgod/mutants/internal/dto"
+	"github.com/rafgod/mutants-go/internal/dto"
 )
 
 var dnaPattern = regexp.MustCompile(`(?i)^[ATCG]+$`)

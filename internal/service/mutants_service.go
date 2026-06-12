@@ -1,8 +1,8 @@
 package service
 
 import (
-	"github.com/rafgod/mutants/internal/helper"
-	"github.com/rafgod/mutants/internal/repository"
+	"github.com/rafgod/mutants-go/internal/helper"
+	"github.com/rafgod/mutants-go/internal/repository"
 )
 
 type MutantsService struct {

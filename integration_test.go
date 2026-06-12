@@ -10,8 +10,8 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/rafgod/mutants/internal/app"
-	"github.com/rafgod/mutants/internal/dto"
+	"github.com/rafgod/mutants-go/internal/app"
+	"github.com/rafgod/mutants-go/internal/dto"
 )
 
 // Tests migrados del proyecto Java original (MutantProjectApplicationTests).

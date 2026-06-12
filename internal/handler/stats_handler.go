@@ -4,7 +4,7 @@ import (
 	"encoding/json"
 	"net/http"
 
-	"github.com/rafgod/mutants/internal/service"
+	"github.com/rafgod/mutants-go/internal/service"
 )
 
 type StatsHandler struct {

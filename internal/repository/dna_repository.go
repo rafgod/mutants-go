@@ -1,6 +1,6 @@
 package repository
 
-import "github.com/rafgod/mutants/internal/model"
+import "github.com/rafgod/mutants-go/internal/model"
 
 type DNARepository interface {
 	FindByDNASequence(sequence string) (*model.DNA, bool)
